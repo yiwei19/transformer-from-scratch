@@ -1,8 +1,8 @@
 # Transformer Modules (From Scratch, PyTorch)
 
-Hi, this is one of the series repos recorded Yi's learning notes on AI.
+Hi! This repo is part of a series where I record my learning notes on AI engineering.
 
-In this repo, we will implement the Transformer model from scratch using PyTorch. The code is organized as a Python package (`transformer_modules/`) where each core component (attention, encoder/decoder, MLP/FFN, normalization, positional encoding, and the top-level model wrapper) lives in its own file.
+Here I implement the **Transformer** from scratch using **PyTorch**. The code is organized as a Python package (`transformer_modules/`), where each core component (attention, encoder/decoder, FFN/MLP, normalization, positional encoding, and the top-level model wrapper) lives in its own file.
 
 > Goal: readable Transformer building blocks you can inspect, run, and extend.
 
@@ -10,20 +10,20 @@ In this repo, we will implement the Transformer model from scratch using PyTorch
 
 
 ## Repository Structure
-
+```text
 transformer_modules/
-├── init.py
-├── attention.py
-├── config.py
-├── decoder.py
-├── encoder.py
-├── mlp.py
-├── model.py
-├── normalization.py
-└── positional_encoding.py
+  __init__.py
+  attention.py
+  config.py
+  decoder.py
+  encoder.py
+  mlp.py
+  model.py
+  normalization.py
+  positional_encoding.py
 train_demo.py
-
-### What each module contains (high level)
+```
+## What each module contains
 
 - `attention.py`  
   Attention primitives (typically scaled dot-product attention) and Multi-Head Attention.
@@ -56,8 +56,3 @@ train_demo.py
 Minimal dependencies (typical):
 - Python 3.9+
 - PyTorch
-
-If you have a `requirements.txt`, install with:
-
-```bash
-pip install -r requirements.txt
